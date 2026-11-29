@@ -12,7 +12,7 @@ gitu = "0.44.0"
 ## https://mise-tools.jdx.dev/tools/lazygit
 lazygit = "0.66.3"
 ## https://mise-tools.jdx.dev/tools/prek
-prek = "0.5.9"
+prek = "0.5.10"
 
 ## Create a .mise.local.toml to add machine-specific tooling.
 #  Instead of installing all tools on every machine, keep the
