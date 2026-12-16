@@ -10,7 +10,7 @@ direnv = "2.38.2"
 ## https://mise-tools.jdx.dev/tools/gitu
 gitu = "0.44.0"
 ## https://mise-tools.jdx.dev/tools/lazygit
-lazygit = "0.66.3"
+lazygit = "0.67.0"
 ## https://mise-tools.jdx.dev/tools/prek
 prek = "0.6.0"
 
