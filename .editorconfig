@@ -1,0 +1,74 @@
+##########################################################
+# https://editorconfig.org                               #
+#                                                        #
+# Save this file, or individual sections from this file, #
+# as .editorconfig at the root of your repository.       #
+##########################################################
+
+## top-most EditorConfig file
+root = true
+
+## Unix-style newlines, and end every file with a newline
+[*]
+charset = utf-8
+
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+indent_style = space
+indent_size = 2
+
+## Markdown
+[*.md]
+trim_trailing_whitespace = false
+
+## JSON / JSON with comments
+[*.{json,jsonc}]
+indent_style = space
+indent_size = 2
+
+## TOML
+[*.toml]
+indent_style = space
+indent_size = 2
+
+## YAML
+[*.{yaml,yml}]
+indent_style = space
+indent_size = 2
+
+## Python
+[*.{ini,py}]
+indent_size = 4
+
+## Go
+[*.go]
+indent_style = tab
+indent_size = tab
+tab_width = 2
+
+## Shells
+[*.{sh,bash,zsh,ksh}]
+switch_case_indent = true
+space_redirects = true
+
+## PowerShell
+[*.{ps1,psm1,psd1,ps1xml}]
+end_of_line = crlf
+# Use spaces around operators
+powershell_space_before_opening_brace = true
+
+# PowerShell-specific formatting conventions
+powershell_align_assignment_statement = true
+powershell_align_property_value_pairs = true
+powershell_align_comment = true
+powershell_use_correct_casing = true
+
+## Windows batch scripts
+[*.{bat,cmd}]
+end_of_line = crlf
+
+## Dockerfiles
+[Dockerfile]
+indent_size = 4
