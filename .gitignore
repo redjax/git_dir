@@ -70,5 +70,8 @@
 ## Override for ignoring .local files
 *.local.yml
 
+## Allow .editorconfig
+!.editorconfig
+
 ## Allow renovate.json
 !renovate.json
