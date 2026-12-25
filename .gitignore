@@ -76,5 +76,8 @@
 ## Allow yamlling config
 !.yamllint.yml
 
+## Allow .shellcheckrc config
+!.shellcheckrc
+
 ## Allow renovate.json
 !renovate.json
