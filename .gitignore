@@ -79,5 +79,8 @@
 ## Allow .shellcheckrc config
 !.shellcheckrc
 
+## Allow ruff config
+!ruff.toml
+
 ## Allow renovate.json
 !renovate.json
