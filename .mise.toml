@@ -5,6 +5,8 @@ python = "3.15.3"
 uv = "0.13.14"
 ## https://mise-tools.jdx.dev/tools/ruff
 ruff = "0.17.8"
+## https://mise-tools.jdx.dev/tools/markdownlint-cli2
+markdownlint-cli2 = "0.25.0"
 ## https://github.com/aquaproj/aqua-registry/blob/main/pkgs/go-task/task/pkg.yaml
 "aqua:go-task/task" = "3.55.0"
 ## https://mise-tools.jdx.dev/tools/direnv

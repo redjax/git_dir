@@ -82,5 +82,8 @@
 ## Allow ruff config
 !ruff.toml
 
+## Allow markdownlint-cli2 config
+!.markdownlint-cli2.yaml
+
 ## Allow renovate.json
 !renovate.json
