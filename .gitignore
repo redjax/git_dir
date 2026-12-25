@@ -73,5 +73,8 @@
 ## Allow .editorconfig
 !.editorconfig
 
+## Allow yamlling config
+!.yamllint.yml
+
 ## Allow renovate.json
 !renovate.json
