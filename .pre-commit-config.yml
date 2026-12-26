@@ -20,3 +20,9 @@ repos:
     hooks:
       - id: check-github-workflows
         args: ["--verbose"]
+
+  - repo: https://github.com/DavidAnson/markdownlint-cli2
+    rev: v0.25.0
+    hooks:
+      - id: markdownlint-cli2
+        args: [--fix]
