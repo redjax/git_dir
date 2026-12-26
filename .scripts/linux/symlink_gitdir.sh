@@ -19,7 +19,7 @@ function usage() {
 
 while [[ $# -gt 0 ]]; do
   case $1 in
-    -t|--sync-target)
+    -t | --sync-target)
       if [[ -z "${2:-}" ]]; then
         echo "[ERROR] --sync-target provided, but no target path given."
         usage
@@ -28,7 +28,7 @@ while [[ $# -gt 0 ]]; do
       LINK_DEST="$2"
       shift 2
       ;;
-    -h|--help)
+    -h | --help)
       usage
       exit 0
       ;;
@@ -52,8 +52,8 @@ fi
 
 ## Exit if the destination already exists
 if [[ -e "$LINK_DEST" ]]; then
-    echo "[ERROR] Destination path already exists: $LINK_DEST"
-    exit 1
+  echo "[ERROR] Destination path already exists: $LINK_DEST"
+  exit 1
 fi
 
 echo "Creating symlink:"
@@ -67,7 +67,7 @@ if ! ln -s "$LINK_SRC" "$LINK_DEST" 2>&1; then
   echo "        Source: ${LINK_SRC}"
   echo "        Destination: ${LINK_DEST}"
 
-  exit $?
+  exit 1
 else
   echo ""
   echo "[INFO] Symlink created: $LINK_DEST -> $LINK_SRC"

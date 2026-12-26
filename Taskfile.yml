@@ -30,7 +30,7 @@ tasks:
     desc: Synchronize all git directories in the current path
     cmds:
       - task: git:fetch-all
- 
+
   gitleaks-scan:
     desc: Run Gitleaks on all repositories
     cmds:

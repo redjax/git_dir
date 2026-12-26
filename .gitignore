@@ -73,5 +73,17 @@
 ## Allow .editorconfig
 !.editorconfig
 
+## Allow yamlling config
+!.yamllint.yml
+
+## Allow .shellcheckrc config
+!.shellcheckrc
+
+## Allow ruff config
+!ruff.toml
+
+## Allow markdownlint-cli2 config
+!.markdownlint-cli2.yaml
+
 ## Allow renovate.json
 !renovate.json
