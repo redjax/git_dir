@@ -15,6 +15,7 @@ vars:
 
 tasks:
   info:
+    desc: Show machine info
     cmds:
       ## Hostname (all platforms)
       - |
